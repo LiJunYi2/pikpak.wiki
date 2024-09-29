@@ -4,7 +4,7 @@
 ## 参数说明
 #### 一、获取登录后的token:
 
-**必传userName、passWord，device_id可传可不传。 **
+必传userName、passWord，device_id可传可不传。
 
 1. clientId=1：默认值，模拟Android端登录;
 2. clientId=2：则模拟的是web端登录;
