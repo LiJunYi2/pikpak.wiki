@@ -8,7 +8,7 @@
 
 **纸鸢接口调整示例：,server_type：请求登录邮箱的方式，默认是pop3，可以不传此参数。对于qq、foxmail 可以设定为imap。其他的目前仅使用pop3**
 
-```
+``` python
 def get_verification_code(email, password):
     url = "https://ppcode.bilivo.top/get_code"
 
@@ -85,7 +85,7 @@ def get_verification_code(email, password):
 
 **请求Body参数**
 
-```javascript
+```json
 {
 	"userName": "123@outlook.com",
 	"passWord": "123456",
@@ -107,7 +107,7 @@ def get_verification_code(email, password):
 
 * 成功(200)
 
-```javascript
+```json
 {
 	"code": 200,
 	"verification_code": "401145",
@@ -118,7 +118,7 @@ def get_verification_code(email, password):
 
 * 失败(500)
 
-```javascript
+```json
 {
 	"code": 500,
 	"verification_code": " ",
@@ -128,7 +128,7 @@ def get_verification_code(email, password):
 
 *  无法登录(500)
 
-```javascript
+```json
 {
 	"code": 500,
 	"msg": "多次尝试连接到邮件服务器失败...",
